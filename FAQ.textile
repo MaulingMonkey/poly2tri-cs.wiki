@@ -1,0 +1,4 @@
+h3. Q.  What's the current status of development for Poly2Tri's C# port?  (Last updated 3/25/2010)
+Currently the library is mostly in maintenance mode -- I'll update the library to quash bugs whenever possible, however, I'm unmotivated to add major features or do major overhauls myself currently.  You are of course welcome and encouraged to fork and improve the library yourself, and I'd be more than happy to merge obvious improvements back into my fork of the library.
+
+Longer term, I suspect sometime within the next few (3-5) months I'll at least work on improving the examples and porting more of the existing demos from their Java or C++ equivalents.
