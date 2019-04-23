@@ -2,10 +2,10 @@ When: February 22nd, 2010
 With: Release x86 Build of 24061c83385d1e4a837d12f105ccc3d44a426324
 Where: On a 2.66 GHz Intel Core i7 920 running Windows 7 x64
 
-!http://github.com/MaulingMonkey/poly2tri-cs/raw/wiki/screenshots/two.png!
+!https://raw.githubusercontent.com/MaulingMonkey/poly2tri-cs/wiki/screenshots/two.png!
 
-!http://github.com/MaulingMonkey/poly2tri-cs/raw/wiki/screenshots/bird.png!
+!https://raw.githubusercontent.com/MaulingMonkey/poly2tri-cs/wiki/screenshots/bird.png!
 
-!http://github.com/MaulingMonkey/poly2tri-cs/raw/wiki/screenshots/debug2.png!
+!https://raw.githubusercontent.com/MaulingMonkey/poly2tri-cs/wiki/screenshots/debug2.png!
 
-!http://github.com/MaulingMonkey/poly2tri-cs/raw/wiki/screenshots/sketchup.png!
+!https://raw.githubusercontent.com/MaulingMonkey/poly2tri-cs/wiki/screenshots/sketchup.png!
